@@ -40,13 +40,13 @@ header >p {
     font-size: 1em;
 }
 
-header p>a {
+a {
     color: white;
     font-weight: bolder;
     text-decoration: none;
 }
 
-header p>a:hover {
+p>a:hover {
     text-decoration: underline;
 }
 
@@ -94,4 +94,11 @@ section >p {
 
 #img02 {
     background-image: url('../imagens/background002.jpg');
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 15px;
+    text-align: center;
 }
